@@ -1,0 +1,200 @@
+/* 
+* {
+    margin: 0;
+    padding: 0;
+}
+.nav {
+    background-color: darkcyan;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav > ul {
+    display: flex;
+}
+.nav > ul > li {
+    list-style-type: none;
+    padding: 10px 0px;
+}
+
+.nav > ul > li > a {
+    font-size: 1.5rem;
+    color: aliceblue;
+    transition: all 2s;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-right: 1px solid #fff;
+}
+
+.nav > ul > li:hover > a {
+    background-color: darkblue;
+}
+.nav > ul > li:first-child > a {
+    border-left: 1px solid #fff;
+} */
+
+/* 
+.d {
+    background-color: darkcyan;
+    margin-top: 10px;
+    opacity: 0;
+    width: 110px;
+    visibility: hidden;
+    transition: 2s;
+    position: absolute;
+}
+.d > li {
+    list-style: none;
+    padding: 10px 0;
+    border-bottom: 1px solid #fff;
+}
+.d > li > a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    margin-left: 10px;
+}
+.nav > ul > li > .d > li:hover {
+    background-color: darkblue;
+    transition: 2s;
+}
+.d > li:first-child {
+    border-top: 1px solid #fff;
+}
+.nav > ul > li:hover > .d {
+    opacity: 1;
+    visibility: visible;
+} */
+/* 
+* {
+    margin: 0;
+    padding: 0;
+}
+.nav {
+    background-color: darkcyan;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav > ul {
+    display: flex;
+}
+.nav > ul > li {
+    list-style-type: none;
+    padding: 10px 0;
+}
+.nav > ul > li:hover {
+    transition: all 2s;
+    background-color: darkblue;
+}
+.nav > ul > li > a {
+    text-decoration: none;
+    padding: 15px 20px;
+    color: aliceblue;
+    font-size: 1.5rem;
+}
+d menu 
+.d {
+    position: absolute;
+    background-color: darkcyan;
+    width: 110px;
+    transition: all 2s;
+    margin-top: 10px;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.d > li {
+    list-style-type: none;
+    padding: 15px 0;
+    border-bottom: 1px solid #fff;
+}
+.d > li:hover {
+    transition: all 2s;
+    background-color: darkblue;
+}
+.d > li > a {
+    text-decoration: none;
+    font-size: 1.5rem;
+    margin-left: 15px;
+    color: aliceblue;
+}
+.d > li:first-child {
+    border-top: 1px solid #fff;
+}
+.nav > ul > li:hover .d {
+    opacity: 1;
+    visibility: visible;
+} 
+ */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: darkcyan;
+    color: aliceblue;
+    align-items: center;
+}
+.nav > ul {
+    display: flex;
+}
+.nav > ul > li:hover {
+    background-color: darkblue;
+    transition: 2s;
+}
+.nav > ul > li {
+    list-style-type: none;
+    padding: 10px 0;
+    border-right: 1px solid #fff;
+}
+.nav > ul > li > a {
+    padding: 10px 20px;
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 1.5rem;
+}
+.nav > ul > li:first-child > a {
+    border-left: 1px solid #fff;
+}
+/* d menu  */
+.d {
+    position: absolute;
+    background-color: darkcyan;
+    margin-top: 10px;
+    width: 110px;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: 2s;
+}
+.d > li {
+    list-style-type: none;
+    padding: 10px 0;
+    border-bottom: 1px solid #fff;
+}
+.d > li:hover {
+    background-color: darkblue;
+    transition: 2s;
+}
+.d > li > a {
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 1.5rem;
+    margin-left: 15px;
+    padding: 10px 0;
+}
+.d > li:first-child {
+    border-top: 1px solid #fff;
+}
+.nav > ul > li:hover > ul {
+    opacity: 1;
+    visibility: visible;
+}

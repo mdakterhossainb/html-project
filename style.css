@@ -1,0 +1,390 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+nav > .Logo > h2 {
+    margin-left: 50px;
+    color: aliceblue;
+}
+.navbar {
+    background-image: linear-gradient(rgb(29, 97, 97), rgb(3, 44, 44));
+    background-color: teal;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar > ul {
+    display: flex;
+    margin-right: 50px;
+}
+.navbar > ul > li {
+    list-style: none;
+    box-shadow: 10px 10px 8px rgb(65, 51, 75);
+    padding: 15px 0px;
+}
+
+.navbar > ul > li > a {
+    text-decoration: none;
+    font-size: 18px;
+    padding: 15px 20px;
+    transition: 2s;
+    color: aliceblue;
+    border-right: 1px solid rgb(255, 255, 255);
+}
+.navbar > ul > li:hover > a {
+    background-color: darkblue;
+}
+
+.navbar > ul > li:first-child > a {
+    border-left: 1px solid rgb(255, 255, 255);
+    padding: 20px;
+    margin-left: -22px;
+}
+/* dropdown menu code starts here  */
+.dropdown {
+    background-color: darkcyan;
+    margin-top: 15px;
+    text-align: center;
+    width: 150px;
+    position: absolute;
+    opacity: 0;
+    transition: 2s;
+    visibility: hidden;
+    transform: scaleY(0);
+    transform-origin: top;
+    box-shadow: 10px 10px 8px rebeccapurple;
+}
+.dropdown > li {
+    box-shadow: 10px 10px 8px rebeccapurple;
+    list-style: none;
+    padding: 15px 0;
+    border: 1px solid #fff;
+}
+.dropdown > li:hover {
+    background-color: darkblue;
+    color: aliceblue;
+}
+.dropdown > li > a {
+    text-decoration: none;
+    color: aliceblue;
+}
+.navbar > ul > li:hover > .dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: scaleY(1);
+}
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.404), rgba(0, 0, 0, 0.425)), url(images/ddd.jpeg);
+    height: 90vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.container {
+    text-align: center;
+    padding: 50px;
+}
+.container > h1 {
+    background-color: rgb(62, 73, 88);
+    width: 522px;
+    font-size: 3rem;
+    color: #fff;
+    padding: 33px;
+    margin: auto;
+    border-radius: 12px;
+}
+p {
+    margin: 11px;
+    font-size: 1.2rem;
+}
+button {
+    background-color: rgb(53, 110, 196);
+    border: 3px solid rgb(21, 146, 4);
+    padding: 12px 20px;
+    border-radius: 35px 8px;
+    font-size: 1.4rem;
+}
+button:hover {
+    background-color: darkslategray;
+    color: #fff;
+}
+.fab {
+    font-size: 2rem;
+    margin: 50px 0 10px 0;
+}
+.icon > a > i {
+    background-color: rgba(22, 22, 22, 0.144);
+    color: #fff;
+    padding: 15px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    transition: 2s;
+}
+
+.icon > a > i:hover {
+    background-color: rgb(0, 0, 0);
+    color: #fff;
+    transform: rotate(360deg);
+}
+/* first section starts here */
+.first-container {
+    display: flex;
+    padding: 111px;
+    margin: auto;
+    width: 1000px;
+    text-align: center;
+    justify-content: space-between;
+}
+
+.programming {
+    width: 300px;
+}
+
+.programming:hover {
+    transition: 2s;
+    box-shadow: 8px 5px 5px gray, -8px -5px 5px gray;
+    width: 300px;
+}
+
+.programming > i {
+    font-size: 2rem;
+    padding: 22px;
+}
+.programming > h2 {
+    text-transform: capitalize;
+}
+/* first section ends here */
+/* <!-- second section starts here  --> */
+.title > h2 {
+    font-size: 3rem;
+    text-align: center;
+    position: relative;
+}
+
+.h {
+    width: 150px;
+    margin: 20px auto;
+    height: 5px;
+    background-color: red;
+}
+.smart {
+    display: flex;
+    width: 1000px;
+    margin: 60px auto;
+    align-items: center;
+    justify-content: space-between;
+}
+.smart-text {
+    width: 500px;
+}
+.smart-text > h1 {
+    margin: 20px 0;
+}
+.smart-text > p {
+    margin: 0;
+    padding: 0;
+}
+.fimg {
+    height: 400px;
+    text-align: center;
+}
+.fat {
+    background-color: darkred;
+    color: #fff;
+    padding: 10px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+.fat:hover {
+    background-color: darkslategray;
+    color: #fff;
+}
+/* <!-- second section ends here  --> */
+/* <!-- third section starts here  --> */
+.services-title {
+    margin: 50px auto;
+    text-align: center;
+}
+.services-title > h2 {
+    font-size: 3rem;
+}
+.services-title > h3 {
+    font-size: 1rem;
+    margin: 15px;
+}
+.services-text {
+    display: grid;
+    width: 1000px;
+    margin: 60px auto;
+    grid-template-columns: repeat(3, 1fr);
+}
+.services-text > .composer {
+    background-color: rgb(175, 247, 247);
+    text-align: center;
+    margin: 15px;
+    border-radius: 14px;
+    box-shadow: 2px 2px 10px gray;
+}
+.services-text > .composer:hover {
+    background-color: rgb(20, 141, 141);
+    color: aliceblue;
+    box-shadow: 7px 5px 4px rgb(69, 101, 116), -7px -5px 4px rgb(69, 101, 116);
+}
+.services-text > .composer > i {
+    font-size: 2rem;
+    margin: 15px;
+}
+.services-text > .composer > h3 {
+    font-size: 1.42rem;
+    text-transform: capitalize;
+}
+/* third section ends here  */
+/* forth section starts here  */
+.card-design {
+    display: grid;
+    width: 1000px;
+    margin: 60px auto;
+    grid-template-columns: repeat(3, 1fr);
+}
+.course > h2 {
+    text-align: center;
+    font-size: 2rem;
+    text-transform: capitalize;
+}
+.card {
+    margin: 0 20px;
+    box-shadow: 2px 2px 10px rgb(69, 101, 116);
+    text-align: center;
+}
+.card:hover {
+    box-shadow: 7px 5px 4px rgb(69, 101, 116), -7px -5px 4px rgb(69, 101, 116);
+}
+
+.card-text > h3 {
+    font-size: 1.5rem;
+    padding: 8px;
+}
+.card > .image {
+    width: 300px;
+    height: 230px;
+}
+.card-text {
+    background-color: rgb(187, 213, 205);
+    padding-bottom: 5px;
+}
+.price {
+    border-top: 1px dotted rgb(17, 19, 21);
+    border-bottom: 1px dotted rgb(17, 19, 21);
+    padding: 5px;
+}
+.money {
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.card-text > a {
+    text-decoration: none;
+    background-color: rgb(65, 9, 9);
+    padding: 8px;
+    margin: 8px;
+    display: inline-block;
+    color: #fff;
+    border-radius: 11px;
+}
+.card-text > a:hover {
+    background-color: pink;
+    color: #000;
+}
+/* forth section ends here  */
+
+/* fifth section starts here  */
+.test {
+    margin: auto;
+    text-align: center;
+    width: 1000px;
+    text-transform: capitalize;
+}
+.test h2 {
+    font-size: 32px;
+}
+.test p {
+    letter-spacing: 5px;
+    color: #625d5d;
+}
+.test-man {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 1000px;
+    margin: auto;
+}
+.person {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    margin: 15px;
+}
+
+.timg {
+    width: 100px;
+    height: 100px;
+    margin: 15px;
+    border: 1px solid red;
+    border-radius: 50%;
+}
+
+.person > span {
+    margin-left: 110px;
+    padding: 0;
+    display: inline-block;
+}
+.range {
+    background-color: rgb(193, 169, 131);
+    padding: 50px;
+}
+.name {
+    font-size: 1.42rem;
+    margin: 10px;
+}
+.ptext p {
+    font-size: 15px;
+}
+.rating {
+    color: rgb(238, 141, 6);
+    margin-left: 8px;
+}
+/* fifth section ends here  */
+/* parallax section starts here  */
+.parallax {
+    width: 1000px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 40px auto;
+    justify-content: space-between;
+    text-align: center;
+}
+.para {
+    color: #ffffff;
+    margin: 15px;
+    padding: 20px;
+}
+.paralax {
+    background-image: url(images/1.jpg);
+    background-position: 0%;
+    background-size: cover;
+    padding: 20px;
+    margin-bottom: 50px;
+    background-repeat: no-repeat;
+}
+.blogt {
+    width: 1000px;
+    text-align: center;
+    margin: auto;
+}
+.blogt h4 {
+    letter-spacing: 5px;
+    color: #625d5d;
+}
+/* parallax section endss here  */
